@@ -96,6 +96,24 @@ export const config = {
             image: "/images/project-library-system.jpg",
             link: "https://github.com/danhwn06-be/eBooks-library",
             description: "Led the team to build a web-based library management solution replacing handwritten book tracking. Analyzed customer requirements, developed the book borrowing/returning workflow and book search feature, and delivered on time so admins could manage tasks efficiently."
+        },
+        {
+            id: 4,
+            title: "Fashi Shop",
+            category: "Full Stack E-Commerce",
+            technologies: "React (Vite), Node.js, Express, PostgreSQL, Google Gemini AI",
+            image: "/images/project-4.webp",
+            link: "https://github.com/tdat910/Fashi-Shop",
+            description: "Fashion e-commerce web application featuring product pagination and an integrated Google Gemini AI chatbot connected directly to PostgreSQL for product consultation, powered by a React (Vite) frontend and Node.js/Express REST API."
+        },
+        {
+            id: 5,
+            title: "Stationery Shop Website",
+            category: "Full Stack E-Commerce",
+            technologies: "Laravel, PHP, Blade, MySQL, HTML, CSS, JavaScript",
+            image: "/images/project-5.webp",
+            link: "https://github.com/tdat910/stationery-shop-website",
+            description: "Stationery store management and e-commerce system built with Laravel following the MVC pattern. Includes Gmail authentication, role-based access control, product CRUD, shopping cart, order management and history, search/filtering, and AI product recommendations."
         }
     ],
     contact: {
