@@ -151,7 +151,7 @@
 @media only screen and (min-width: 1025px) {
   .about-section {
     width: var(--cWidth);
-    justify-content: right;
+    justify-content: flex-start;
     max-width: 1920px;
     height: var(--vh);
     padding: 0px;
@@ -160,7 +160,7 @@
 
   .about-me {
     padding: 0px;
-    width: 50%;
+    width: 40%;
   }
 
   .about-me p {

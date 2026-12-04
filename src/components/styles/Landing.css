@@ -251,7 +251,8 @@ h2.landing-info-h2 {
   position: relative;
   margin-left: -5px;
   display: block;
-  line-height: 50px;
+  line-height: 1.15;
+  padding-bottom: 0.12em;
   overflow: visible;
   filter: drop-shadow(0 0 15px rgba(196, 129, 255, 0.4));
   letter-spacing: -0.02em;
@@ -374,6 +375,7 @@ h2.landing-info-h2 {
 
   h2.landing-info-h2 {
     font-size: 38px;
+    line-height: 1.15;
   }
 }
 
@@ -402,6 +404,7 @@ h2.landing-info-h2 {
 
   h2.landing-info-h2 {
     font-size: 55px;
+    line-height: 1.15;
   }
 }
 
@@ -476,5 +479,6 @@ h2.landing-info-h2 {
 
   h2.landing-info-h2 {
     font-size: 75px;
+    line-height: 1.15;
   }
 }

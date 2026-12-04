@@ -12,9 +12,23 @@ export const config = {
     },
     about: {
         title: "About Me",
-        description: "I'm a <highlight-wrap>Software | Engineer</highlight-wrap> and final-year student at <gradient>Passerelles Numériques Vietnam</gradient> (PNV). Experienced in <gradient>full-stack web development</gradient> and data processing, I build <glow>scalable RESTful APIs</glow>, interactive React dashboards, and clean user experiences. Certified in <glow>Google AI Essentials & Cybersecurity</glow>, I constantly seek opportunities to sharpen my skills and contribute to impactful projects."
+        description: "I'm a <highlight>Software Engineer</highlight> and final-year student at <gradient>Passerelles Numériques Vietnam</gradient> (PNV). Experienced in <gradient>full-stack web development</gradient> and data processing, I build <glow>scalable RESTful APIs</glow>, interactive React dashboards, and clean user experiences. Certified in <glow>Google AI Essentials & Cybersecurity</glow>, I constantly seek opportunities to sharpen my skills and contribute to impactful projects."
     },
     experiences: [
+        {
+            position: "Specialization Module - Testing",
+            company: "Shade of Hue",
+            period: "12/2026 - 01/2027",
+            location: "Da Nang City",
+            description: "Completed a 6-week intensive Manual & Automation Testing training program (Dec 2026 – Jan 2027) covering PSTE Manual Testing, AI-assisted testing, Selenium WebDriver (POM, TestNG, Grid, Jenkins), and Playwright (locators, fixtures, network mocking, debugging).",
+            responsibilities: [
+                "Mastered manual testing fundamentals: SDLC, test planning, test case design, bug reporting, and mobile testing (PSTE)",
+                "Applied AI-assisted manual, exploratory, and automated testing workflows with prompt engineering",
+                "Built automated test suites using Selenium WebDriver, Page Object Model, data-driven testing, TestNG, Selenium Grid, and Jenkins",
+                "Developed end-to-end Playwright tests with resilient locators, fixtures, hooks, authentication, network mocking, and trace debugging"
+            ],
+            technologies: ["Manual Testing", "Selenium", "Playwright", "TestNG", "Jenkins", "AI-Assisted Testing"]
+        },
         {
             position: "Software Engineer - Intern",
             company: "Aufinia Company",
