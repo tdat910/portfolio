@@ -34,12 +34,12 @@ export const config = {
             company: "Aufinia Company",
             period: "06/2026 - 08/2026",
             location: "Da Nang City",
-            description: "Processed and analyzed risky SAP datasets with Polars (reducing processing time by 60%) and built 15 interactive dashboards with 60 charts and 30 data tables using React and AG Grid to support audit visualization.",
+            description: "Migrated SAP audit analytics pipelines from ECC to S/4HANA using Python (Polars), validated Order-to-Cash test datasets in MySQL, and updated JavaScript dashboard logic to ensure accurate audit visualization.",
             responsibilities: [
-                "Processed and analyzed risky SAP datasets with Polars to support audits",
-                "Built 15 interactive dashboards containing 60 charts and 30 data tables using React and AG Grid",
-                "Reduced data processing time by 60% using Polars",
-                "Collaborated with the engineering team using Agile/Scrum methodology and GitHub"
+                "Migrated SAP audit analytics code from ECC to S/4HANA using Python (Polars), updating table and field mappings and business logic.",
+                "Wrote 40 Python test data scripts for the Order-to-Cash (sales and customer payment) process and verified that the data displayed correctly on dashboards.",
+                "Updated dashboard formulas in the JavaScript front end to match S/4HANA tables and fields.",
+                "Debugged Python data pipelines, validated output in MySQL, and collaborated through GitHub."
             ],
             technologies: ["ReactJS", "TypeScript", "NodeJS", "Polars", "AG Grid", "GitHub"]
         },
